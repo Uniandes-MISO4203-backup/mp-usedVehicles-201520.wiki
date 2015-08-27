@@ -1,1 +1,1 @@
-Welcome to the mp-usedVehicles wiki!
+Welcome to the HotWheels wiki!
